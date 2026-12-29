@@ -1,4 +1,4 @@
-name: Daily Full-NSE Swing Scan
+name: Daily 10Y NSE Breakout Scan
 
 on:
   schedule:
@@ -24,17 +24,17 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run Full-NSE Scanner
+      - name: Run 10-Year Breakout Scanner
         run: python scanner.py
 
-      - name: Commit and push updated scan results
+      - name: Commit and push swingpulse_breakouts.json
         run: |
           git config --local user.name "SwingPulse Bot"
           git config --local user.email "bot@swingpulse.local"
-          git add scan_results.json swingpulse_full_nse_top_picks.csv
+          git add swingpulse_breakouts.json
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Update full-NSE swing scan results"
+            git commit -m "Update 10Y NSE breakout watchlist"
             git push
           fi
