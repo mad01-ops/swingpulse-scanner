@@ -1,0 +1,24 @@
+{
+  "updated_ist": "29 Dec 2026, 12:35 PM IST",
+  "total_scanned": 2470,
+  "stocks": [
+    {
+      "symbol": "KRISHANA",
+      "ltp": 254.36,
+      "chg": 1.6,
+      "trigger_10y": 256.61,
+      "high_3y": 256.61,
+      "high_5y": 256.61,
+      "high_10y": 256.61,
+      "ema50": 234.58,
+      "ema200": 183.08,
+      "rsi14": 65.8,
+      "rvol": 1.84,
+      "sl": 236.55,
+      "target": 298.89,
+      "score": 88,
+      "setup_type": "10Y Coil",
+      "updated_ist": "29 Dec 2026, 12:35 PM IST"
+    }
+  ]
+}
